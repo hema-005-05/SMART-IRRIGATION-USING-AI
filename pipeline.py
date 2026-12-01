@@ -3,10 +3,10 @@ from dataclasses import dataclass
 import numpy as np
 import pandas as pd
 
-from .dbn_model import DBNModel
-from .evaluation import evaluate
-from .hmm_model import HMMModel
-from .kalman_filter import KalmanFilterModel
+from dbn_model import DBNModel
+from evaluation import evaluate
+from hmm_model import HMMModel
+from kalman_filter import KalmanFilterModel
 
 REQUIRED = ["air_temperature", "humidity", "rainfall", "solar_radiation", "irrigation",
             "soil_moisture_measured", "soil_moisture_reference"]
