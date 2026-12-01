@@ -7,8 +7,8 @@ import pandas as pd
 import streamlit as st
 
 from generate_dataset import generate
-from src.pipeline import REQUIRED, Params, run_pipeline
-from src import visualization as viz
+from pipeline import REQUIRED, Params, run_pipeline
+import visualization as viz
 
 st.set_page_config(page_title="Smart Irrigation AI", page_icon="🌱", layout="wide")
 st.title("🌱 Smart Irrigation System using AI")
